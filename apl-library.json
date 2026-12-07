@@ -2,7 +2,7 @@
   "name": "dagster_duckdb_pandas",
   "package": "dagster-duckdb-pandas",
   "version": "1.0.0",
-  "title": "مكتبة dagster_duckdb_pandas — مكتبة dagster_duckdb_pandas للغة APL للغة APL",
+  "title": "مكتبة dagster_duckdb_pandas للغة APL",
   "description": "مكتبة dagster_duckdb_pandas للغة APL. كلمات عربية للغة APL تلف حزمة dagster_duckdb_pandas.",
   "entry": "dagster_duckdb_pandas_funcs.py",
   "license": "PSF-2.0",
