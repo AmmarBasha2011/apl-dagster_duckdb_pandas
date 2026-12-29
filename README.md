@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة dagster_duckdb_pandas للغة APL
 
 مكتبة dagster_duckdb_pandas للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dagster_duckdb_pandas`.
